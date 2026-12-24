@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --ink: #1b2430;
+  --sub: #55606e;
+  --line: #c3cad3;
+  --paper: #fff;
+  --main: #1f4e79;
+  --right: #17683a;
+  --right-bg: #e9f5ed;
+  --wrong: #a8261c;
+  --wrong-bg: #fceeec;
+  font-family: system-ui, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic UI', sans-serif;
+  line-height: 1.7;
+  color: var(--ink);
+  background: #f3f5f8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; overflow-wrap: anywhere; }
+.site { background: var(--main); color: #fff; }
+.site h1 { max-width: 46rem; margin: 0 auto; padding: .7rem 1rem; font-size: 1.1rem; }
+main { max-width: 46rem; margin: 0 auto; padding: 1rem 1rem 3rem; }
+h2 { font-size: 1.15rem; line-height: 1.5; margin: 0 0 .75rem; }
+h2:focus, .last:focus { outline: none; }
+p { margin: 0 0 .75rem; }
+
+button { font: inherit; color: var(--main); background: var(--paper); border: 1px solid var(--main); border-radius: 6px; padding: .5rem 1rem; min-height: 2.75rem; cursor: pointer; }
+button:hover:enabled { background: #e8eff6; }
+button:disabled { color: var(--sub); border-color: var(--line); cursor: default; }
+button.primary { color: #fff; background: var(--main); font-weight: 600; }
+button.primary:hover:enabled { background: #173b5c; }
+button.primary:disabled { color: var(--sub); background: #e2e6eb; }
+:focus-visible { outline: 3px solid #d98200; outline-offset: 2px; }
+
+fieldset { border: 1px solid var(--line); border-radius: 8px; background: var(--paper); margin: 0 0 1rem; padding: .5rem 1rem .75rem; min-width: 0; }
+legend { font-weight: 600; padding: 0 .4rem; }
+fieldset label { display: flex; align-items: center; gap: .5rem; min-height: 2.5rem; cursor: pointer; }
+input { width: 1.15rem; height: 1.15rem; flex: none; accent-color: var(--main); }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); column-gap: 1rem; }
+.tools, .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.tools { margin: .5rem 0 0; }
+.scope { margin-bottom: .5rem; }
+.actions { margin-bottom: 2rem; }
+.last, .notice { padding: .75rem 1rem; border-radius: 8px; background: #e8eff6; font-weight: 600; }
+.notice { background: #fff4d6; font-weight: 400; }
+
+table { width: 100%; border-collapse: collapse; background: var(--paper); margin-bottom: .75rem; }
+th, td { border-bottom: 1px solid var(--line); padding: .4rem .5rem; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+th:first-child { text-align: left; white-space: normal; }
+tbody th { font-weight: 400; }
+
+.status { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+.status p { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; font-variant-numeric: tabular-nums; }
+.status button { flex: none; }
+.prompt { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: .75rem 1rem; }
+.choices { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: .6rem; }
+.choices button { width: 100%; display: flex; gap: .75rem; align-items: flex-start; text-align: left; color: var(--ink); border-color: var(--line); padding: .7rem .9rem; }
+.choices button:hover:enabled { border-color: var(--main); }
+.choices .number { flex: none; font-weight: 600; color: var(--main); }
+.choices small { display: block; font-size: .875rem; color: var(--sub); }
+.choices .mark { display: block; }
+.choices .right { border: 2px solid var(--right); background: var(--right-bg); }
+.choices .right .mark { color: var(--right); }
+.choices .wrong { border: 2px solid var(--wrong); background: var(--wrong-bg); }
+.choices .wrong .mark { color: var(--wrong); }
+.explanation { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 1rem; }
+.explanation.right h2 { color: var(--right); }
+.explanation.wrong h2 { color: var(--wrong); }
+.full { margin-left: .75rem; font-size: .875rem; color: var(--sub); }
+.hint { font-size: .875rem; color: var(--sub); }
+.explanation .hint { margin-left: .75rem; }
+@media (hover: none) { .hint { display: none; } }

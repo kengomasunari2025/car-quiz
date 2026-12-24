@@ -1,0 +1,7 @@
+# Netlifyのビルド設定。セキュリティヘッダは public/_headers に書いてある
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
